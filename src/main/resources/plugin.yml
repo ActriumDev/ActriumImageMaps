@@ -1,0 +1,7 @@
+name: ActriumImageMaps
+version: '1.0'
+main: gay.skitbet.actriumImageMaps.ActriumImageMaps
+api-version: '1.21'
+commands:
+  mapimage:
+    description: Map images!
